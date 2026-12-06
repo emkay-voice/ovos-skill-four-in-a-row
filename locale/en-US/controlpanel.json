@@ -1,0 +1,21 @@
+{
+ "fourinarow.title": "Four in a Row",
+ "fourinarow.game": "The game",
+ "fourinarow.none": "No saved game – say play to start one.",
+ "fourinarow.playing": "The game is on now.",
+ "fourinarow.play": "Play on the device",
+ "fourinarow.started": "It starts on the device.",
+ "fourinarow.reset": "Start over",
+ "fourinarow.was_reset": "The saved game is gone.",
+ "fourinarow.confirm_reset": "Throw away the saved game?",
+ "fourinarow.stop": "Stop the game",
+ "fourinarow.settings": "Settings",
+ "fourinarow.pictures": "Show pictures",
+ "fourinarow.layout": "Screen layout",
+ "fourinarow.layout_auto": "As the screen stands",
+ "fourinarow.layout_portrait": "Portrait",
+ "fourinarow.layout_landscape": "Landscape",
+ "fourinarow.discs": "Discs (you – Emkay)",
+ "fourinarow.intro": "Four in a row against Emkay, by voice. The columns are numbered 1 to 7, so a move is just \"4\". Easy, normal or hard, you start or Emkay does. Play on the screen or with your own frame - drop Emkay's discs where it says. Say \"play four in a row\".",
+ "fourinarow.rules": "Rules • You drop red and begin; Emkay drops yellow. The columns are numbered 1 to 7 from the left - just say the column: 4. • A disc falls to the lowest free hole of its column. Then it is the other's turn. • Four of your discs in a row - across, up or on the slant - wins. • When the frame is full and nobody has four, it is a draw. • On a real frame: drop Emkay's discs where it says. Say undo to take back a move, or ask for a hint."
+}

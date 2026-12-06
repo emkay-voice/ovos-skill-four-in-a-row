@@ -1,0 +1,95 @@
+{
+ "controlpanel": 1,
+ "id": "fourinarow",
+ "title": "fourinarow.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.fourinarow.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "fourinarow.intro"
+  },
+  {
+   "type": "text",
+   "text": "fourinarow.rules"
+  },
+  {
+   "type": "status",
+   "heading": "fourinarow.game",
+   "query": "ovos.fourinarow.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "fourinarow.none",
+     "when": "!saved"
+    },
+    {
+     "text": "fourinarow.playing",
+     "when": "playing"
+    },
+    {
+     "label": "fourinarow.discs",
+     "value": "{discs}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "fourinarow.play",
+     "send": "ovos.fourinarow.start",
+     "done": "fourinarow.started",
+     "when": "!playing"
+    },
+    {
+     "label": "fourinarow.reset",
+     "send": "ovos.fourinarow.reset",
+     "done": "fourinarow.was_reset",
+     "when": "saved",
+     "confirm": "fourinarow.confirm_reset"
+    },
+    {
+     "label": "fourinarow.stop",
+     "send": "ovos.fourinarow.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "fourinarow.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "fourinarow.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "fourinarow.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "fourinarow.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "fourinarow.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "fourinarow.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

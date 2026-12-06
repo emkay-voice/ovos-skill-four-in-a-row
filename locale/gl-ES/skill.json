@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Catro en raia",
+  "description": "Catro en raia contra Emkay coa voz. As columnas están numeradas do 1 ao 7, así que unha xogada é só \"4\". Fácil, normal ou difícil, comezas ti ou Emkay. Xoga na pantalla ou co teu taboleiro - bota as fichas de Emkay onde diga. Di \"xoga a catro en raia\".",
+  "examples": [
+    "xoga a catro en raia",
+    "4",
+    "columna 6",
+    "onde botaches",
+    "dáme unha pista",
+    "desfacer",
+    "xoga a catro en raia, comezas ti",
+    "amosa as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

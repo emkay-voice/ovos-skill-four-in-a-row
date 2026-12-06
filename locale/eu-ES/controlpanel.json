@@ -1,0 +1,21 @@
+{
+ "fourinarow.title": "Lau lerroan",
+ "fourinarow.game": "Jokoa",
+ "fourinarow.none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+ "fourinarow.playing": "Jokoa martxan dago.",
+ "fourinarow.play": "Jokatu gailuan",
+ "fourinarow.started": "Gailuan hasten da.",
+ "fourinarow.reset": "Hasi berriro",
+ "fourinarow.was_reset": "Gordetako jokoa ezabatu da.",
+ "fourinarow.confirm_reset": "Gordetako jokoa ezabatu?",
+ "fourinarow.stop": "Gelditu jokoa",
+ "fourinarow.settings": "Ezarpenak",
+ "fourinarow.pictures": "Erakutsi irudiak",
+ "fourinarow.layout": "Pantailaren norabidea",
+ "fourinarow.layout_auto": "Pantaila dagoen bezala",
+ "fourinarow.layout_portrait": "Bertikala",
+ "fourinarow.layout_landscape": "Horizontala",
+ "fourinarow.discs": "Fitxak (zu – Emkay)",
+ "fourinarow.intro": "Lau lerroan Emkayren aurka ahotsez. Zutabeak 1etik 7ra zenbakituta daude, beraz mugimendu bat \"4\" besterik ez da. Erraza, normala edo zaila, zu hasten zara edo Emkay. Jokatu pantailan edo zure taulan - bota Emkayren fitxak berak esan bezala. Esan \"jokatu lau lerroan\".",
+ "fourinarow.rules": "Arauak • Zuk gorriak botatzen dituzu eta zu hasten zara; Emkayk horiak. Zutabeak 1etik 7ra zenbakituta daude ezkerretik - esan zutabea besterik ez: 4. • Fitxa bat bere zutabeko zulo libre baxuenera erortzen da. Gero bestearen txanda da. • Zure lau fitxa lerroan - horizontalean, bertikalean edo diagonalean - irabazten dute. • Taula beteta badago eta inork ez badu lau, berdinketa da. • Benetako taula batean: bota Emkayren fitxak berak esan bezala. Esan desegin mugimendu bat atzera egiteko, edo eskatu aholku bat."
+}

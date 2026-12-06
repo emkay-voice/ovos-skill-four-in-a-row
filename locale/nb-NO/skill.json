@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Fire på rad",
+  "description": "Fire på rad mot Emkay med stemmen. Kolonnene har numrene 1 til 7, så et trekk er bare \"4\". Lett, normal eller vanskelig, du begynner eller Emkay. Spill på skjermen eller med din egen ramme - legg Emkays brikker der den sier. Si \"spill fire på rad\".",
+  "examples": [
+    "spill fire på rad",
+    "4",
+    "kolonne 6",
+    "hvor la du",
+    "gi meg et tips",
+    "angre",
+    "spill fire på rad, du begynner",
+    "vis reglene"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

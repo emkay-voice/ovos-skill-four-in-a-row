@@ -1,0 +1,21 @@
+{
+ "fourinarow.title": "Quatre en ligne",
+ "fourinarow.game": "La partie",
+ "fourinarow.none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+ "fourinarow.playing": "La partie est en cours.",
+ "fourinarow.play": "Jouer sur l'appareil",
+ "fourinarow.started": "Elle démarre sur l'appareil.",
+ "fourinarow.reset": "Recommencer",
+ "fourinarow.was_reset": "La partie sauvegardée est supprimée.",
+ "fourinarow.confirm_reset": "Supprimer la partie sauvegardée ?",
+ "fourinarow.stop": "Arrêter la partie",
+ "fourinarow.settings": "Réglages",
+ "fourinarow.pictures": "Afficher les images",
+ "fourinarow.layout": "Orientation de l'écran",
+ "fourinarow.layout_auto": "Comme l'écran est posé",
+ "fourinarow.layout_portrait": "Portrait",
+ "fourinarow.layout_landscape": "Paysage",
+ "fourinarow.discs": "Pions (toi – Emkay)",
+ "fourinarow.intro": "Quatre en ligne contre Emkay, à la voix. Les colonnes sont numérotées de 1 à 7, alors un coup, c'est juste \"4\". Facile, normal ou difficile, tu commences ou Emkay. Joue à l'écran ou avec ta propre grille - place les pions d'Emkay là où il le dit. Dis \"joue à quatre en ligne\".",
+ "fourinarow.rules": "Règles • Tu joues les rouges et tu commences ; Emkay joue les jaunes. Les colonnes sont numérotées de 1 à 7 depuis la gauche - dis simplement la colonne : 4. • Un pion tombe dans le trou libre le plus bas de sa colonne. Puis c'est à l'autre. • Quatre de tes pions alignés - à l'horizontale, à la verticale ou en diagonale - gagnent. • Quand la grille est pleine sans que personne n'en ait quatre, c'est match nul. • Avec une vraie grille : place les pions d'Emkay là où il le dit. Dis annule pour reprendre un coup, ou demande un indice."
+}

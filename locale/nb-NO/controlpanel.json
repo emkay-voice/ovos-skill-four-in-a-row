@@ -1,0 +1,21 @@
+{
+ "fourinarow.title": "Fire på rad",
+ "fourinarow.game": "Spillet",
+ "fourinarow.none": "Ingen lagret spill – si spill for å starte et.",
+ "fourinarow.playing": "Spillet er i gang nå.",
+ "fourinarow.play": "Spill på enheten",
+ "fourinarow.started": "Det starter på enheten.",
+ "fourinarow.reset": "Begynn på nytt",
+ "fourinarow.was_reset": "Det lagrede spillet er borte.",
+ "fourinarow.confirm_reset": "Kaste det lagrede spillet?",
+ "fourinarow.stop": "Stopp spillet",
+ "fourinarow.settings": "Innstillinger",
+ "fourinarow.pictures": "Vis bilder",
+ "fourinarow.layout": "Skjermretning",
+ "fourinarow.layout_auto": "Slik skjermen står",
+ "fourinarow.layout_portrait": "Stående",
+ "fourinarow.layout_landscape": "Liggende",
+ "fourinarow.discs": "Brikker (du – Emkay)",
+ "fourinarow.intro": "Fire på rad mot Emkay med stemmen. Kolonnene har numrene 1 til 7, så et trekk er bare \"4\". Lett, normal eller vanskelig, du begynner eller Emkay. Spill på skjermen eller med din egen ramme - legg Emkays brikker der den sier. Si \"spill fire på rad\".",
+ "fourinarow.rules": "Regler • Du legger rød og begynner; Emkay legger gul. Kolonnene har numrene 1 til 7 fra venstre - si bare kolonnen: 4. • En brikke faller ned i det nederste ledige hullet i sin kolonne. Så er det den andres tur. • Fire av brikkene dine på rad - vannrett, loddrett eller på skrå - vinner. • Er rammen full uten at noen har fire, blir det uavgjort. • Med en ekte ramme: legg Emkays brikker der den sier. Si angre for å ta tilbake et trekk, eller be om et tips."
+}

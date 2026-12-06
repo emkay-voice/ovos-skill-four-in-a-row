@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Quattro in fila",
+  "description": "Quattro in fila contro Emkay con la voce. Le colonne sono numerate da 1 a 7, quindi una mossa è solo \"4\". Facile, normale o difficile, cominci tu o Emkay. Gioca sullo schermo o con la tua griglia - metti le pedine di Emkay dove dice. Di' \"gioca a quattro in fila\".",
+  "examples": [
+    "gioca a quattro in fila",
+    "4",
+    "colonna 6",
+    "dove hai messo",
+    "dammi un suggerimento",
+    "annulla",
+    "gioca a quattro in fila, comincia tu",
+    "mostra le regole"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

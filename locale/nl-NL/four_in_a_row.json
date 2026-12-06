@@ -1,0 +1,145 @@
+{
+ "lang": "nl",
+ "title": "Vier op een rij",
+ "names": [
+  "vier op een rij",
+  "vier op rij"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "emkay_first": [
+  "jij begint",
+  "begin jij maar",
+  "emkay begint"
+ ],
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik zeggen"
+ ],
+ "status_q": [
+  "hoeveel schijven",
+  "stand",
+  "status",
+  "welke kolommen zijn vol"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "waar gooide je",
+  "wat was je zet",
+  "jouw zet"
+ ],
+ "hint": [
+  "een tip",
+  "geef me een tip",
+  "help me",
+  "waar moet ik gooien",
+  "stel een zet voor"
+ ],
+ "undo": [
+  "terug",
+  "neem dat terug",
+  "ongedaan maken"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Jij gooit rood en begint; Emkay gooit geel. De kolommen zijn genummerd van 1 tot 7 vanaf links - zeg gewoon de kolom: 4.",
+  "Een schijf valt in het laagste vrije gat van zijn kolom. Dan is de ander aan de beurt.",
+  "Vier van jouw schijven op een rij - horizontaal, verticaal of schuin - winnen.",
+  "Is het rek vol en heeft niemand vier, dan is het gelijkspel.",
+  "Met een echt rek: gooi de schijven van Emkay waar hij zegt. Zeg terug om een zet terug te nemen, of vraag om een tip."
+ ],
+ "say": {
+  "intro": "Welkom bij Vier op een rij!",
+  "welcome_back": "Welkom terug bij Vier op een rij.",
+  "bye": "Het spel is bewaard. Zeg speel vier op een rij om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "geen",
+  "intro_rules": "Jij gooit rood, ik gooi geel. De kolommen zijn genummerd van 1 tot 7 vanaf links, dus zeg gewoon de kolom. Vier op een rij wint - horizontaal, verticaal of schuin. Speel je met een echt rek? Gooi dan mijn schijven waar ik zeg.",
+  "i_start": "Ik begin.",
+  "your_turn": "Jouw beurt.",
+  "you_drop": "Jij gooit in {col}.",
+  "i_drop": "Ik gooi in {col}.",
+  "i_dropped": "Ik gooide in {col}.",
+  "you_win": "Vier op een rij - jij wint! Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "i_win": "Vier op een rij - ik win. Goed spel! Zeg nieuw spel voor nog een.",
+  "draw": "Het rek is vol - gelijkspel.",
+  "status": "Jij hebt {you} schijven erin, ik heb er {me}.",
+  "full_columns": "Vol: {cols}.",
+  "say_column": "Zeg een kolom van 1 tot 7.",
+  "full": "Kolom {col} is vol.",
+  "hint_col": "Probeer kolom {col}.",
+  "undone": "Ik heb jouw laatste zet en de mijne teruggenomen.",
+  "nothing_to_undo": "Er is niets terug te nemen.",
+  "help": "Zeg de kolom waar je in gooit, van 1 tot 7 - gewoon 4, of kolom 4. Zeg terug om een zet terug te nemen, vraag om een tip, waar ik gooide, of welke kolommen vol zijn."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "your_turn": "Jouw beurt",
+  "won": "Jij wint!",
+  "lost": "Emkay wint",
+  "draw": "Gelijkspel"
+ },
+ "store": {
+  "name": "Vier op een rij",
+  "description": "Vier op een rij tegen Emkay met je stem. De kolommen zijn genummerd van 1 tot 7, dus een zet is gewoon \"4\". Makkelijk, normaal of moeilijk, jij begint of Emkay. Speel op het scherm of met je eigen rek - gooi de schijven van Emkay waar hij zegt. Zeg \"speel vier op een rij\".",
+  "examples": [
+   "speel vier op een rij",
+   "4",
+   "kolom 6",
+   "waar gooide je",
+   "geef me een tip",
+   "terug",
+   "speel vier op een rij, jij begint",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Vier op een rij",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "discs": "Schijven (jij – Emkay)"
+ }
+}

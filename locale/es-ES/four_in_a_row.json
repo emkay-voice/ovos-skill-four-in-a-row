@@ -1,0 +1,145 @@
+{
+ "lang": "es",
+ "title": "Cuatro en raya",
+ "names": [
+  "cuatro en raya",
+  "cuatro en línea"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para niños"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "empiezas tú",
+  "empieza tú",
+  "emkay empieza"
+ ],
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que decir"
+ ],
+ "status_q": [
+  "cuántas fichas",
+  "marcador",
+  "estado",
+  "qué columnas están llenas"
+ ],
+ "repeat": [
+  "repite",
+  "dilo otra vez",
+  "dónde has echado",
+  "cuál fue tu jugada",
+  "tu jugada"
+ ],
+ "hint": [
+  "una pista",
+  "dame una pista",
+  "ayúdame",
+  "dónde echo",
+  "sugiere una jugada"
+ ],
+ "undo": [
+  "deshacer",
+  "deshaz",
+  "atrás"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo"
+ ],
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_heading": "Reglas",
+ "rules_page": [
+  "Tú echas rojas y empiezas; Emkay echa amarillas. Las columnas están numeradas del 1 al 7 desde la izquierda - di solo la columna: 4.",
+  "Una ficha cae al hueco libre más bajo de su columna. Luego le toca al otro.",
+  "Cuatro de tus fichas en raya - en horizontal, en vertical o en diagonal - ganan.",
+  "Si el tablero se llena sin que nadie tenga cuatro, es empate.",
+  "Con un tablero de verdad: echa las fichas de Emkay donde diga. Di deshacer para retirar una jugada, o pide una pista."
+ ],
+ "say": {
+  "intro": "¡Bienvenido a Cuatro en raya!",
+  "welcome_back": "Bienvenido de nuevo a Cuatro en raya.",
+  "bye": "La partida está guardada. Di juega a cuatro en raya para seguir.",
+  "list": "{items} y {last}",
+  "none": "ninguna",
+  "intro_rules": "Tú echas rojas, yo amarillas. Las columnas están numeradas del 1 al 7 desde la izquierda, así que di solo la columna. Cuatro en raya gana - en horizontal, en vertical o en diagonal. ¿Juegas con un tablero de verdad? Entonces echa mis fichas donde yo diga.",
+  "i_start": "Empiezo yo.",
+  "your_turn": "Te toca.",
+  "you_drop": "Echas en la {col}.",
+  "i_drop": "Echo en la {col}.",
+  "i_dropped": "He echado en la {col}.",
+  "you_win": "Cuatro en raya - ¡ganas tú! ¡Bien jugado! Di juego nuevo para otra.",
+  "i_win": "Cuatro en raya - gano yo. ¡Buena partida! Di juego nuevo para otra.",
+  "draw": "El tablero está lleno - es empate.",
+  "status": "Tú tienes {you} fichas dentro, yo tengo {me}.",
+  "full_columns": "Llenas: {cols}.",
+  "say_column": "Di una columna del 1 al 7.",
+  "full": "La columna {col} está llena.",
+  "hint_col": "Prueba la columna {col}.",
+  "undone": "He retirado tu última jugada y la mía.",
+  "nothing_to_undo": "No hay nada que deshacer.",
+  "help": "Di la columna donde echas, del 1 al 7 - solo 4, o columna 4. Di deshacer para retirar una jugada, pide una pista, pregunta dónde he echado, o qué columnas están llenas."
+ },
+ "panel": {
+  "you": "Tú",
+  "emkay": "Emkay",
+  "your_turn": "Te toca",
+  "won": "¡Has ganado!",
+  "lost": "Emkay ha ganado",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Cuatro en raya",
+  "description": "Cuatro en raya contra Emkay con la voz. Las columnas están numeradas del 1 al 7, así que una jugada es solo \"4\". Fácil, normal o difícil, empiezas tú o Emkay. Juega en la pantalla o con tu propio tablero - echa las fichas de Emkay donde diga. Di \"juega a cuatro en raya\".",
+  "examples": [
+   "juega a cuatro en raya",
+   "4",
+   "columna 6",
+   "dónde has echado",
+   "dame una pista",
+   "deshacer",
+   "juega a cuatro en raya, empiezas tú",
+   "enseña las reglas"
+  ]
+ },
+ "cp": {
+  "title": "Cuatro en raya",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "discs": "Fichas (tú – Emkay)"
+ }
+}

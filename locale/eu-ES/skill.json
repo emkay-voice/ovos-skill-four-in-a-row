@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lau lerroan",
+  "description": "Lau lerroan Emkayren aurka ahotsez. Zutabeak 1etik 7ra zenbakituta daude, beraz mugimendu bat \"4\" besterik ez da. Erraza, normala edo zaila, zu hasten zara edo Emkay. Jokatu pantailan edo zure taulan - bota Emkayren fitxak berak esan bezala. Esan \"jokatu lau lerroan\".",
+  "examples": [
+    "jokatu lau lerroan",
+    "4",
+    "6. zutabea",
+    "non bota duzu",
+    "eman aholku bat",
+    "desegin",
+    "jokatu lau lerroan, zu hasi",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

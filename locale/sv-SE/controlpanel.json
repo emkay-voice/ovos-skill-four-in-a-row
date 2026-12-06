@@ -1,0 +1,21 @@
+{
+ "fourinarow.title": "Fyra i rad",
+ "fourinarow.game": "Spelet",
+ "fourinarow.none": "Inget sparat spel – säg spela för att starta ett.",
+ "fourinarow.playing": "Spelet pågår nu.",
+ "fourinarow.play": "Spela på enheten",
+ "fourinarow.started": "Det startar på enheten.",
+ "fourinarow.reset": "Börja om",
+ "fourinarow.was_reset": "Det sparade spelet är borta.",
+ "fourinarow.confirm_reset": "Släng det sparade spelet?",
+ "fourinarow.stop": "Stoppa spelet",
+ "fourinarow.settings": "Inställningar",
+ "fourinarow.pictures": "Visa bilder",
+ "fourinarow.layout": "Skärmens riktning",
+ "fourinarow.layout_auto": "Som skärmen står",
+ "fourinarow.layout_portrait": "Stående",
+ "fourinarow.layout_landscape": "Liggande",
+ "fourinarow.discs": "Brickor (du – Emkay)",
+ "fourinarow.intro": "Fyra i rad mot Emkay med rösten. Kolumnerna är numrerade 1 till 7, så ett drag är bara \"4\". Lätt, normal eller svår, du börjar eller Emkay. Spela på skärmen eller med din egen ram - lägg Emkays brickor där den säger. Säg \"spela fyra i rad\".",
+ "fourinarow.rules": "Regler • Du lägger röd och börjar; Emkay lägger gul. Kolumnerna är numrerade 1 till 7 från vänster - säg bara kolumnen: 4. • En bricka faller ner i det lägsta lediga hålet i sin kolumn. Sedan är det den andres tur. • Fyra av dina brickor i rad - vågrätt, lodrätt eller snett - vinner. • Är ramen full utan att någon har fyra, blir det oavgjort. • Med en riktig ram: lägg Emkays brickor där den säger. Säg ångra för att ta tillbaka ett drag, eller be om ett tips."
+}

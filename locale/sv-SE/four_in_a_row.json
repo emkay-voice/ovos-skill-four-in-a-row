@@ -1,0 +1,145 @@
+{
+ "lang": "sv",
+ "title": "Fyra i rad",
+ "names": [
+  "fyra i rad",
+  "fyra på rad"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "emkay_first": [
+  "du börjar",
+  "börja du",
+  "emkay börjar"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag säga"
+ ],
+ "status_q": [
+  "hur många brickor",
+  "ställningen",
+  "status",
+  "vilka kolumner är fulla"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "var lade du",
+  "vad var ditt drag",
+  "ditt drag"
+ ],
+ "hint": [
+  "ett tips",
+  "ge mig ett tips",
+  "hjälp mig",
+  "var ska jag lägga",
+  "föreslå ett drag"
+ ],
+ "undo": [
+  "ångra",
+  "ta tillbaka",
+  "backa"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du lägger röd och börjar; Emkay lägger gul. Kolumnerna är numrerade 1 till 7 från vänster - säg bara kolumnen: 4.",
+  "En bricka faller ner i det lägsta lediga hålet i sin kolumn. Sedan är det den andres tur.",
+  "Fyra av dina brickor i rad - vågrätt, lodrätt eller snett - vinner.",
+  "Är ramen full utan att någon har fyra, blir det oavgjort.",
+  "Med en riktig ram: lägg Emkays brickor där den säger. Säg ångra för att ta tillbaka ett drag, eller be om ett tips."
+ ],
+ "say": {
+  "intro": "Välkommen till Fyra i rad!",
+  "welcome_back": "Välkommen tillbaka till Fyra i rad.",
+  "bye": "Spelet är sparat. Säg spela fyra i rad för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "inga",
+  "intro_rules": "Du lägger röd, jag lägger gul. Kolumnerna är numrerade 1 till 7 från vänster, så säg bara kolumnen. Fyra i rad vinner - vågrätt, lodrätt eller snett. Spelar du med en riktig ram? Lägg då mina brickor där jag säger.",
+  "i_start": "Jag börjar.",
+  "your_turn": "Din tur.",
+  "you_drop": "Du lägger i {col}.",
+  "i_drop": "Jag lägger i {col}.",
+  "i_dropped": "Jag lade i {col}.",
+  "you_win": "Fyra i rad - du vinner! Bra spelat! Säg nytt spel för ett till.",
+  "i_win": "Fyra i rad - jag vinner. Bra spel! Säg nytt spel för ett till.",
+  "draw": "Ramen är full - det blir oavgjort.",
+  "status": "Du har {you} brickor i, jag har {me}.",
+  "full_columns": "Fulla: {cols}.",
+  "say_column": "Säg en kolumn från 1 till 7.",
+  "full": "Kolumn {col} är full.",
+  "hint_col": "Prova kolumn {col}.",
+  "undone": "Jag tog tillbaka ditt senaste drag och mitt.",
+  "nothing_to_undo": "Det finns inget att ta tillbaka.",
+  "help": "Säg kolumnen du lägger i, från 1 till 7 - bara 4, eller kolumn 4. Säg ångra för att ta tillbaka ett drag, be om ett tips, fråga var jag lade, eller vilka kolumner som är fulla."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vann!",
+  "lost": "Emkay vann",
+  "draw": "Oavgjort"
+ },
+ "store": {
+  "name": "Fyra i rad",
+  "description": "Fyra i rad mot Emkay med rösten. Kolumnerna är numrerade 1 till 7, så ett drag är bara \"4\". Lätt, normal eller svår, du börjar eller Emkay. Spela på skärmen eller med din egen ram - lägg Emkays brickor där den säger. Säg \"spela fyra i rad\".",
+  "examples": [
+   "spela fyra i rad",
+   "4",
+   "kolumn 6",
+   "var lade du",
+   "ge mig ett tips",
+   "ångra",
+   "spela fyra i rad, du börjar",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Fyra i rad",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "discs": "Brickor (du – Emkay)"
+ }
+}

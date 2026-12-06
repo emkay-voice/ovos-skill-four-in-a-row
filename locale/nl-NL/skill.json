@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Vier op een rij",
+  "description": "Vier op een rij tegen Emkay met je stem. De kolommen zijn genummerd van 1 tot 7, dus een zet is gewoon \"4\". Makkelijk, normaal of moeilijk, jij begint of Emkay. Speel op het scherm of met je eigen rek - gooi de schijven van Emkay waar hij zegt. Zeg \"speel vier op een rij\".",
+  "examples": [
+    "speel vier op een rij",
+    "4",
+    "kolom 6",
+    "waar gooide je",
+    "geef me een tip",
+    "terug",
+    "speel vier op een rij, jij begint",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

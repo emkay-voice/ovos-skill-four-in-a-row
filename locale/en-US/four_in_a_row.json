@@ -1,0 +1,149 @@
+{
+ "lang": "en",
+ "title": "Four in a Row",
+ "names": [
+  "four in a row",
+  "connect four",
+  "four in a line"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "emkay_first": [
+  "you start",
+  "you begin",
+  "emkay starts",
+  "you go first"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i say"
+ ],
+ "status_q": [
+  "how many discs",
+  "score",
+  "status",
+  "which columns are full"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "where did you go",
+  "what was your move",
+  "your move"
+ ],
+ "hint": [
+  "hint",
+  "a hint",
+  "help me",
+  "where should i go",
+  "suggest a move"
+ ],
+ "undo": [
+  "undo",
+  "take back",
+  "take that back",
+  "go back"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "You drop red and begin; Emkay drops yellow. The columns are numbered 1 to 7 from the left - just say the column: 4.",
+  "A disc falls to the lowest free hole of its column. Then it is the other's turn.",
+  "Four of your discs in a row - across, up or on the slant - wins.",
+  "When the frame is full and nobody has four, it is a draw.",
+  "On a real frame: drop Emkay's discs where it says. Say undo to take back a move, or ask for a hint."
+ ],
+ "say": {
+  "intro": "Welcome to Four in a Row!",
+  "welcome_back": "Welcome back to Four in a Row.",
+  "bye": "The game is saved. Say play four in a row to go on.",
+  "list": "{items} and {last}",
+  "none": "none",
+  "intro_rules": "You drop red, I drop yellow. The columns are numbered 1 to 7 from the left, so just say the column. Four in a row wins - across, up or on the slant. Playing with a real frame? Then drop my discs where I say.",
+  "i_start": "I begin.",
+  "your_turn": "Your turn.",
+  "you_drop": "You drop in {col}.",
+  "i_drop": "I drop in {col}.",
+  "i_dropped": "I dropped in {col}.",
+  "you_win": "Four in a row - you win! Well played! Say new game for another.",
+  "i_win": "Four in a row - I win. Good game! Say new game for another.",
+  "draw": "The frame is full - it is a draw.",
+  "status": "You have {you} discs in, I have {me}.",
+  "full_columns": "Full: {cols}.",
+  "say_column": "Say a column from 1 to 7.",
+  "full": "Column {col} is full.",
+  "hint_col": "Try column {col}.",
+  "undone": "I took back your last move and mine.",
+  "nothing_to_undo": "There is nothing to take back.",
+  "help": "Say the column you drop in, from 1 to 7 - just 4, or column 4. Say undo to take a move back, ask for a hint or where I went, or which columns are full."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "your_turn": "Your turn",
+  "won": "You won!",
+  "lost": "Emkay won",
+  "draw": "Draw"
+ },
+ "store": {
+  "name": "Four in a Row",
+  "description": "Four in a row against Emkay, by voice. The columns are numbered 1 to 7, so a move is just \"4\". Easy, normal or hard, you start or Emkay does. Play on the screen or with your own frame - drop Emkay's discs where it says. Say \"play four in a row\".",
+  "examples": [
+   "play four in a row",
+   "4",
+   "column 6",
+   "where did you go",
+   "give me a hint",
+   "undo",
+   "play four in a row, you start",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Four in a Row",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw away the saved game?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Landscape",
+  "discs": "Discs (you – Emkay)"
+ }
+}

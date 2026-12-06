@@ -1,0 +1,144 @@
+{
+ "lang": "pt",
+ "title": "Quatro em linha",
+ "names": [
+  "quatro em linha",
+  "quatro em fila"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "você começa",
+  "comece você",
+  "emkay começa"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu digo"
+ ],
+ "status_q": [
+  "quantas fichas",
+  "placar",
+  "situação",
+  "quais colunas estão cheias"
+ ],
+ "repeat": [
+  "repita",
+  "diga de novo",
+  "onde você jogou",
+  "qual foi sua jogada",
+  "sua jogada"
+ ],
+ "hint": [
+  "uma dica",
+  "me dá uma dica",
+  "me ajuda",
+  "onde eu jogo",
+  "sugira uma jogada"
+ ],
+ "undo": [
+  "desfazer",
+  "volta"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Você joga com o vermelho e começa; a Emkay joga com o amarelo. As colunas são numeradas de 1 a 7 a partir da esquerda - diga só a coluna: 4.",
+  "Uma ficha cai no buraco livre mais baixo da sua coluna. Depois é a vez do outro.",
+  "Quatro fichas suas em linha - na horizontal, na vertical ou na diagonal - ganham.",
+  "Se o tabuleiro encher sem ninguém ter quatro, é empate.",
+  "Num tabuleiro de verdade: coloque as fichas da Emkay onde ela disser. Diga desfazer para voltar uma jogada, ou peça uma dica."
+ ],
+ "say": {
+  "intro": "Bem-vindo ao Quatro em linha!",
+  "welcome_back": "Bem-vindo de volta ao Quatro em linha.",
+  "bye": "O jogo está salvo. Diga jogar quatro em linha para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhuma",
+  "intro_rules": "Você joga com o vermelho, eu com o amarelo. As colunas são numeradas de 1 a 7 a partir da esquerda, então diga só a coluna. Quatro em linha ganha - na horizontal, na vertical ou na diagonal. Está jogando num tabuleiro de verdade? Então coloque minhas fichas onde eu disser.",
+  "i_start": "Eu começo.",
+  "your_turn": "Sua vez.",
+  "you_drop": "Você joga na {col}.",
+  "i_drop": "Eu jogo na {col}.",
+  "i_dropped": "Joguei na {col}.",
+  "you_win": "Quatro em linha - você ganha! Muito bem jogado! Diga novo jogo para outro.",
+  "i_win": "Quatro em linha - eu ganho. Bom jogo! Diga novo jogo para outro.",
+  "draw": "O tabuleiro está cheio - é empate.",
+  "status": "Você tem {you} fichas dentro, eu tenho {me}.",
+  "full_columns": "Cheias: {cols}.",
+  "say_column": "Diga uma coluna de 1 a 7.",
+  "full": "A coluna {col} está cheia.",
+  "hint_col": "Tente a coluna {col}.",
+  "undone": "Voltei sua última jogada e a minha.",
+  "nothing_to_undo": "Não há nada para desfazer.",
+  "help": "Diga a coluna onde você joga, de 1 a 7 - só 4, ou coluna 4. Diga desfazer para voltar uma jogada, peça uma dica, pergunte onde eu joguei, ou quais colunas estão cheias."
+ },
+ "panel": {
+  "you": "Você",
+  "emkay": "Emkay",
+  "your_turn": "Sua vez",
+  "won": "Você ganhou!",
+  "lost": "Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Quatro em linha",
+  "description": "Quatro em linha contra a Emkay com a voz. As colunas são numeradas de 1 a 7, então uma jogada é só \"4\". Fácil, normal ou difícil, você começa ou a Emkay. Jogue na tela ou no seu próprio tabuleiro - coloque as fichas da Emkay onde ela disser. Diga \"jogar quatro em linha\".",
+  "examples": [
+   "jogar quatro em linha",
+   "4",
+   "coluna 6",
+   "onde você jogou",
+   "me dá uma dica",
+   "desfazer",
+   "jogar quatro em linha, você começa",
+   "mostre as regras"
+  ]
+ },
+ "cp": {
+  "title": "Quatro em linha",
+  "game": "O jogo",
+  "none": "Nenhum jogo salvo – diga jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no aparelho",
+  "started": "Começa no aparelho.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo salvo foi apagado.",
+  "confirm_reset": "Apagar o jogo salvo?",
+  "stop": "Parar o jogo",
+  "settings": "Configurações",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação da tela",
+  "layout_auto": "Como a tela está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "discs": "Fichas (você – Emkay)"
+ }
+}

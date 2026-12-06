@@ -1,0 +1,144 @@
+{
+ "lang": "pt",
+ "title": "Quatro em linha",
+ "names": [
+  "quatro em linha",
+  "quatro em fila"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "começas tu",
+  "começa tu",
+  "emkay começa"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que digo"
+ ],
+ "status_q": [
+  "quantas fichas",
+  "resultado",
+  "situação",
+  "que colunas estão cheias"
+ ],
+ "repeat": [
+  "repete",
+  "diz outra vez",
+  "onde jogaste",
+  "qual foi a tua jogada",
+  "a tua jogada"
+ ],
+ "hint": [
+  "uma dica",
+  "dá-me uma dica",
+  "ajuda-me",
+  "onde jogo",
+  "sugere uma jogada"
+ ],
+ "undo": [
+  "desfazer",
+  "volta atrás"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "para o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do início",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Tu jogas com o vermelho e começas; a Emkay joga com o amarelo. As colunas estão numeradas de 1 a 7 a partir da esquerda - diz só a coluna: 4.",
+  "Uma ficha cai no buraco livre mais baixo da sua coluna. Depois é a vez do outro.",
+  "Quatro fichas tuas em linha - na horizontal, na vertical ou na diagonal - ganham.",
+  "Se a grelha encher sem ninguém ter quatro, é empate.",
+  "Numa grelha a sério: põe as fichas da Emkay onde ela disser. Diz desfazer para voltar uma jogada atrás, ou pede uma dica."
+ ],
+ "say": {
+  "intro": "Bem-vindo ao Quatro em linha!",
+  "welcome_back": "Bem-vindo de volta ao Quatro em linha.",
+  "bye": "O jogo está guardado. Diz jogar quatro em linha para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhuma",
+  "intro_rules": "Tu jogas com o vermelho, eu com o amarelo. As colunas estão numeradas de 1 a 7 a partir da esquerda, por isso diz só a coluna. Quatro em linha ganha - na horizontal, na vertical ou na diagonal. Estás a jogar numa grelha a sério? Então põe as minhas fichas onde eu disser.",
+  "i_start": "Começo eu.",
+  "your_turn": "A tua vez.",
+  "you_drop": "Jogas na {col}.",
+  "i_drop": "Jogo na {col}.",
+  "i_dropped": "Joguei na {col}.",
+  "you_win": "Quatro em linha - ganhas tu! Muito bem jogado! Diz novo jogo para outro.",
+  "i_win": "Quatro em linha - ganho eu. Bom jogo! Diz novo jogo para outro.",
+  "draw": "A grelha está cheia - é empate.",
+  "status": "Tu tens {you} fichas dentro, eu tenho {me}.",
+  "full_columns": "Cheias: {cols}.",
+  "say_column": "Diz uma coluna de 1 a 7.",
+  "full": "A coluna {col} está cheia.",
+  "hint_col": "Experimenta a coluna {col}.",
+  "undone": "Voltei atrás a tua última jogada e a minha.",
+  "nothing_to_undo": "Não há nada para desfazer.",
+  "help": "Diz a coluna onde jogas, de 1 a 7 - só 4, ou coluna 4. Diz desfazer para voltar uma jogada atrás, pede uma dica, pergunta onde joguei, ou que colunas estão cheias."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "A tua vez",
+  "won": "Ganhaste!",
+  "lost": "A Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Quatro em linha",
+  "description": "Quatro em linha contra a Emkay com a voz. As colunas estão numeradas de 1 a 7, por isso uma jogada é só \"4\". Fácil, normal ou difícil, começas tu ou a Emkay. Joga no ecrã ou na tua própria grelha - põe as fichas da Emkay onde ela disser. Diz \"jogar quatro em linha\".",
+  "examples": [
+   "jogar quatro em linha",
+   "4",
+   "coluna 6",
+   "onde jogaste",
+   "dá-me uma dica",
+   "desfazer",
+   "jogar quatro em linha, começas tu",
+   "mostra as regras"
+  ]
+ },
+ "cp": {
+  "title": "Quatro em linha",
+  "game": "O jogo",
+  "none": "Nenhum jogo guardado – diz jogar para começar um.",
+  "playing": "O jogo está a decorrer.",
+  "play": "Jogar no dispositivo",
+  "started": "Começa no dispositivo.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo guardado foi apagado.",
+  "confirm_reset": "Apagar o jogo guardado?",
+  "stop": "Parar o jogo",
+  "settings": "Definições",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação do ecrã",
+  "layout_auto": "Como o ecrã está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "discs": "Fichas (tu – Emkay)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Fyra i rad",
+  "description": "Fyra i rad mot Emkay med rösten. Kolumnerna är numrerade 1 till 7, så ett drag är bara \"4\". Lätt, normal eller svår, du börjar eller Emkay. Spela på skärmen eller med din egen ram - lägg Emkays brickor där den säger. Säg \"spela fyra i rad\".",
+  "examples": [
+    "spela fyra i rad",
+    "4",
+    "kolumn 6",
+    "var lade du",
+    "ge mig ett tips",
+    "ångra",
+    "spela fyra i rad, du börjar",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

@@ -1,0 +1,144 @@
+{
+ "lang": "gl",
+ "title": "Catro en raia",
+ "names": [
+  "catro en raia",
+  "catro en liña"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para nenos"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "comezas ti",
+  "comeza ti",
+  "emkay comeza"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que dicir"
+ ],
+ "status_q": [
+  "cantas fichas",
+  "marcador",
+  "estado",
+  "que columnas están cheas"
+ ],
+ "repeat": [
+  "repite",
+  "dio outra vez",
+  "onde botaches",
+  "cal foi a túa xogada",
+  "a túa xogada"
+ ],
+ "hint": [
+  "unha pista",
+  "dáme unha pista",
+  "axúdame",
+  "onde boto",
+  "suxire unha xogada"
+ ],
+ "undo": [
+  "desfacer",
+  "atrás"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Ti botas vermellas e comezas; Emkay bota amarelas. As columnas están numeradas do 1 ao 7 desde a esquerda - di só a columna: 4.",
+  "Unha ficha cae no burato libre máis baixo da súa columna. Despois tócalle ao outro.",
+  "Catro fichas túas en raia - en horizontal, en vertical ou en diagonal - gañan.",
+  "Se o taboleiro se enche sen que ninguén teña catro, é empate.",
+  "Cun taboleiro de verdade: bota as fichas de Emkay onde diga. Di desfacer para retirar unha xogada, ou pide unha pista."
+ ],
+ "say": {
+  "intro": "Benvido a Catro en raia!",
+  "welcome_back": "Benvido de novo a Catro en raia.",
+  "bye": "A partida está gardada. Di xoga a catro en raia para continuar.",
+  "list": "{items} e {last}",
+  "none": "ningunha",
+  "intro_rules": "Ti botas vermellas, eu amarelas. As columnas están numeradas do 1 ao 7 desde a esquerda, así que di só a columna. Catro en raia gaña - en horizontal, en vertical ou en diagonal. Xogas cun taboleiro de verdade? Entón bota as miñas fichas onde eu diga.",
+  "i_start": "Comezo eu.",
+  "your_turn": "Tócache.",
+  "you_drop": "Botas na {col}.",
+  "i_drop": "Boto na {col}.",
+  "i_dropped": "Botei na {col}.",
+  "you_win": "Catro en raia - gañas ti! Ben xogado! Di xogo novo para outra.",
+  "i_win": "Catro en raia - gaño eu. Boa partida! Di xogo novo para outra.",
+  "draw": "O taboleiro está cheo - é empate.",
+  "status": "Ti tes {you} fichas dentro, eu teño {me}.",
+  "full_columns": "Cheas: {cols}.",
+  "say_column": "Di unha columna do 1 ao 7.",
+  "full": "A columna {col} está chea.",
+  "hint_col": "Proba a columna {col}.",
+  "undone": "Retirei a túa última xogada e a miña.",
+  "nothing_to_undo": "Non hai nada que desfacer.",
+  "help": "Di a columna onde botas, do 1 ao 7 - só 4, ou columna 4. Di desfacer para retirar unha xogada, pide unha pista, pregunta onde botei, ou que columnas están cheas."
+ },
+ "panel": {
+  "you": "Ti",
+  "emkay": "Emkay",
+  "your_turn": "Tócache",
+  "won": "Gañaches!",
+  "lost": "Emkay gañou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Catro en raia",
+  "description": "Catro en raia contra Emkay coa voz. As columnas están numeradas do 1 ao 7, así que unha xogada é só \"4\". Fácil, normal ou difícil, comezas ti ou Emkay. Xoga na pantalla ou co teu taboleiro - bota as fichas de Emkay onde diga. Di \"xoga a catro en raia\".",
+  "examples": [
+   "xoga a catro en raia",
+   "4",
+   "columna 6",
+   "onde botaches",
+   "dáme unha pista",
+   "desfacer",
+   "xoga a catro en raia, comezas ti",
+   "amosa as regras"
+  ]
+ },
+ "cp": {
+  "title": "Catro en raia",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "discs": "Fichas (ti – Emkay)"
+ }
+}

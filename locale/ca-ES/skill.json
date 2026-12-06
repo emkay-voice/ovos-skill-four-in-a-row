@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Quatre en ratlla",
+  "description": "Quatre en ratlla contra l'Emkay amb la veu. Les columnes estan numerades de l'1 al 7, així que una jugada és només \"4\". Fàcil, normal o difícil, comences tu o l'Emkay. Juga a la pantalla o amb el teu tauler - tira les fitxes de l'Emkay on digui. Digues \"juga a quatre en ratlla\".",
+  "examples": [
+    "juga a quatre en ratlla",
+    "4",
+    "columna 6",
+    "on has tirat",
+    "dona'm una pista",
+    "desfés",
+    "juga a quatre en ratlla, comences tu",
+    "mostra les regles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Cuatro en raya",
+  "description": "Cuatro en raya contra Emkay con la voz. Las columnas están numeradas del 1 al 7, así que una jugada es solo \"4\". Fácil, normal o difícil, empiezas tú o Emkay. Juega en la pantalla o con tu propio tablero - echa las fichas de Emkay donde diga. Di \"juega a cuatro en raya\".",
+  "examples": [
+    "juega a cuatro en raya",
+    "4",
+    "columna 6",
+    "dónde has echado",
+    "dame una pista",
+    "deshacer",
+    "juega a cuatro en raya, empiezas tú",
+    "enseña las reglas"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

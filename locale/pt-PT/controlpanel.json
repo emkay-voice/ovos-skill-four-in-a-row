@@ -1,0 +1,21 @@
+{
+ "fourinarow.title": "Quatro em linha",
+ "fourinarow.game": "O jogo",
+ "fourinarow.none": "Nenhum jogo guardado – diz jogar para começar um.",
+ "fourinarow.playing": "O jogo está a decorrer.",
+ "fourinarow.play": "Jogar no dispositivo",
+ "fourinarow.started": "Começa no dispositivo.",
+ "fourinarow.reset": "Começar de novo",
+ "fourinarow.was_reset": "O jogo guardado foi apagado.",
+ "fourinarow.confirm_reset": "Apagar o jogo guardado?",
+ "fourinarow.stop": "Parar o jogo",
+ "fourinarow.settings": "Definições",
+ "fourinarow.pictures": "Mostrar imagens",
+ "fourinarow.layout": "Orientação do ecrã",
+ "fourinarow.layout_auto": "Como o ecrã está",
+ "fourinarow.layout_portrait": "Retrato",
+ "fourinarow.layout_landscape": "Paisagem",
+ "fourinarow.discs": "Fichas (tu – Emkay)",
+ "fourinarow.intro": "Quatro em linha contra a Emkay com a voz. As colunas estão numeradas de 1 a 7, por isso uma jogada é só \"4\". Fácil, normal ou difícil, começas tu ou a Emkay. Joga no ecrã ou na tua própria grelha - põe as fichas da Emkay onde ela disser. Diz \"jogar quatro em linha\".",
+ "fourinarow.rules": "Regras • Tu jogas com o vermelho e começas; a Emkay joga com o amarelo. As colunas estão numeradas de 1 a 7 a partir da esquerda - diz só a coluna: 4. • Uma ficha cai no buraco livre mais baixo da sua coluna. Depois é a vez do outro. • Quatro fichas tuas em linha - na horizontal, na vertical ou na diagonal - ganham. • Se a grelha encher sem ninguém ter quatro, é empate. • Numa grelha a sério: põe as fichas da Emkay onde ela disser. Diz desfazer para voltar uma jogada atrás, ou pede uma dica."
+}

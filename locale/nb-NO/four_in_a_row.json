@@ -1,0 +1,145 @@
+{
+ "lang": "nb",
+ "title": "Fire på rad",
+ "names": [
+  "fire på rad",
+  "fire i rad"
+ ],
+ "levels": {
+  "easy": [
+   "lett",
+   "enkel",
+   "for barn"
+  ],
+  "hard": [
+   "vanskelig",
+   "vrien"
+  ]
+ },
+ "emkay_first": [
+  "du begynner",
+  "begynn du",
+  "emkay begynner"
+ ],
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg si"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "status",
+  "hvilke kolonner er fulle"
+ ],
+ "repeat": [
+  "gjenta",
+  "si det igjen",
+  "hvor la du",
+  "hva var trekket ditt",
+  "trekket ditt"
+ ],
+ "hint": [
+  "et tips",
+  "gi meg et tips",
+  "hjelp meg",
+  "hvor skal jeg legge",
+  "foreslå et trekk"
+ ],
+ "undo": [
+  "angre",
+  "ta tilbake",
+  "gå tilbake"
+ ],
+ "quit": [
+  "slutt å spille",
+  "avslutt spillet",
+  "jeg vil slutte",
+  "pause spillet",
+  "stopp spillet"
+ ],
+ "restart": [
+  "begynn på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du legger rød og begynner; Emkay legger gul. Kolonnene har numrene 1 til 7 fra venstre - si bare kolonnen: 4.",
+  "En brikke faller ned i det nederste ledige hullet i sin kolonne. Så er det den andres tur.",
+  "Fire av brikkene dine på rad - vannrett, loddrett eller på skrå - vinner.",
+  "Er rammen full uten at noen har fire, blir det uavgjort.",
+  "Med en ekte ramme: legg Emkays brikker der den sier. Si angre for å ta tilbake et trekk, eller be om et tips."
+ ],
+ "say": {
+  "intro": "Velkommen til Fire på rad!",
+  "welcome_back": "Velkommen tilbake til Fire på rad.",
+  "bye": "Spillet er lagret. Si spill fire på rad for å fortsette.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_rules": "Du legger rød, jeg legger gul. Kolonnene har numrene 1 til 7 fra venstre, så si bare kolonnen. Fire på rad vinner - vannrett, loddrett eller på skrå. Spiller du med en ekte ramme? Legg da brikkene mine der jeg sier.",
+  "i_start": "Jeg begynner.",
+  "your_turn": "Din tur.",
+  "you_drop": "Du legger i {col}.",
+  "i_drop": "Jeg legger i {col}.",
+  "i_dropped": "Jeg la i {col}.",
+  "you_win": "Fire på rad - du vinner! Godt spilt! Si nytt spill for et til.",
+  "i_win": "Fire på rad - jeg vinner. Godt spill! Si nytt spill for et til.",
+  "draw": "Rammen er full - det blir uavgjort.",
+  "status": "Du har {you} brikker i, jeg har {me}.",
+  "full_columns": "Fulle: {cols}.",
+  "say_column": "Si en kolonne fra 1 til 7.",
+  "full": "Kolonne {col} er full.",
+  "hint_col": "Prøv kolonne {col}.",
+  "undone": "Jeg tok tilbake det siste trekket ditt og mitt.",
+  "nothing_to_undo": "Det er ikke noe å ta tilbake.",
+  "help": "Si kolonnen du legger i, fra 1 til 7 - bare 4, eller kolonne 4. Si angre for å ta tilbake et trekk, be om et tips, spør hvor jeg la, eller hvilke kolonner som er fulle."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vant!",
+  "lost": "Emkay vant",
+  "draw": "Uavgjort"
+ },
+ "store": {
+  "name": "Fire på rad",
+  "description": "Fire på rad mot Emkay med stemmen. Kolonnene har numrene 1 til 7, så et trekk er bare \"4\". Lett, normal eller vanskelig, du begynner eller Emkay. Spill på skjermen eller med din egen ramme - legg Emkays brikker der den sier. Si \"spill fire på rad\".",
+  "examples": [
+   "spill fire på rad",
+   "4",
+   "kolonne 6",
+   "hvor la du",
+   "gi meg et tips",
+   "angre",
+   "spill fire på rad, du begynner",
+   "vis reglene"
+  ]
+ },
+ "cp": {
+  "title": "Fire på rad",
+  "game": "Spillet",
+  "none": "Ingen lagret spill – si spill for å starte et.",
+  "playing": "Spillet er i gang nå.",
+  "play": "Spill på enheten",
+  "started": "Det starter på enheten.",
+  "reset": "Begynn på nytt",
+  "was_reset": "Det lagrede spillet er borte.",
+  "confirm_reset": "Kaste det lagrede spillet?",
+  "stop": "Stopp spillet",
+  "settings": "Innstillinger",
+  "pictures": "Vis bilder",
+  "layout": "Skjermretning",
+  "layout_auto": "Slik skjermen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "discs": "Brikker (du – Emkay)"
+ }
+}

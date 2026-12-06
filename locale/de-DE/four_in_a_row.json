@@ -1,0 +1,145 @@
+{
+ "lang": "de",
+ "title": "Vier in einer Reihe",
+ "names": [
+  "vier in einer reihe",
+  "vier in reihe"
+ ],
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "emkay_first": [
+  "du fängst an",
+  "du beginnst",
+  "emkay fängt an"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich sagen"
+ ],
+ "status_q": [
+  "wie viele steine",
+  "spielstand",
+  "status",
+  "welche spalten sind voll"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "wo hast du eingeworfen",
+  "was war dein zug",
+  "dein zug"
+ ],
+ "hint": [
+  "ein tipp",
+  "gib mir einen tipp",
+  "hilf mir",
+  "wohin soll ich",
+  "schlag einen zug vor"
+ ],
+ "undo": [
+  "zurück",
+  "nimm das zurück",
+  "rückgängig"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Du wirfst Rot und fängst an; Emkay wirft Gelb. Die Spalten sind von links von 1 bis 7 nummeriert - sag einfach die Spalte: 4.",
+  "Ein Stein fällt in das unterste freie Loch seiner Spalte. Dann ist der andere dran.",
+  "Vier deiner Steine in einer Reihe - waagerecht, senkrecht oder schräg - gewinnen.",
+  "Ist das Gestell voll und niemand hat vier, ist es unentschieden.",
+  "Mit einem echten Gestell: wirf Emkays Steine ein, wo es sagt. Sag zurück, um einen Zug zurückzunehmen, oder frag nach einem Tipp."
+ ],
+ "say": {
+  "intro": "Willkommen bei Vier in einer Reihe!",
+  "welcome_back": "Willkommen zurück bei Vier in einer Reihe.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele vier in einer Reihe, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "none": "keine",
+  "intro_rules": "Du wirfst Rot, ich werfe Gelb. Die Spalten sind von links von 1 bis 7 nummeriert, also sag einfach die Spalte. Vier in einer Reihe gewinnt - waagerecht, senkrecht oder schräg. Spielst du mit einem echten Gestell? Dann wirf meine Steine ein, wo ich es sage.",
+  "i_start": "Ich fange an.",
+  "your_turn": "Du bist dran.",
+  "you_drop": "Du wirfst in {col}.",
+  "i_drop": "Ich werfe in {col}.",
+  "i_dropped": "Ich habe in {col} eingeworfen.",
+  "you_win": "Vier in einer Reihe - du gewinnst! Gut gespielt! Sag neues Spiel für noch eins.",
+  "i_win": "Vier in einer Reihe - ich gewinne. Gutes Spiel! Sag neues Spiel für noch eins.",
+  "draw": "Das Gestell ist voll - unentschieden.",
+  "status": "Du hast {you} Steine drin, ich habe {me}.",
+  "full_columns": "Voll: {cols}.",
+  "say_column": "Sag eine Spalte von 1 bis 7.",
+  "full": "Spalte {col} ist voll.",
+  "hint_col": "Versuch Spalte {col}.",
+  "undone": "Ich habe deinen letzten Zug und meinen zurückgenommen.",
+  "nothing_to_undo": "Es gibt nichts zurückzunehmen.",
+  "help": "Sag die Spalte, in die du wirfst, von 1 bis 7 - einfach 4, oder Spalte 4. Sag zurück, um einen Zug zurückzunehmen, frag nach einem Tipp, wo ich eingeworfen habe, oder welche Spalten voll sind."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Du bist dran",
+  "won": "Du hast gewonnen!",
+  "lost": "Emkay hat gewonnen",
+  "draw": "Unentschieden"
+ },
+ "store": {
+  "name": "Vier in einer Reihe",
+  "description": "Vier in einer Reihe gegen Emkay per Stimme. Die Spalten sind von 1 bis 7 nummeriert, also ist ein Zug einfach \"4\". Leicht, normal oder schwer, du fängst an oder Emkay. Spiel auf dem Bildschirm oder mit deinem eigenen Gestell - wirf Emkays Steine ein, wo es sagt. Sag \"spiele vier in einer Reihe\".",
+  "examples": [
+   "spiele vier in einer Reihe",
+   "4",
+   "Spalte 6",
+   "wo hast du eingeworfen",
+   "gib mir einen Tipp",
+   "zurück",
+   "spiele vier in einer Reihe, du fängst an",
+   "zeig die Regeln"
+  ]
+ },
+ "cp": {
+  "title": "Vier in einer Reihe",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "discs": "Steine (du – Emkay)"
+ }
+}

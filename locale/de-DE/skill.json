@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Vier in einer Reihe",
+  "description": "Vier in einer Reihe gegen Emkay per Stimme. Die Spalten sind von 1 bis 7 nummeriert, also ist ein Zug einfach \"4\". Leicht, normal oder schwer, du fängst an oder Emkay. Spiel auf dem Bildschirm oder mit deinem eigenen Gestell - wirf Emkays Steine ein, wo es sagt. Sag \"spiele vier in einer Reihe\".",
+  "examples": [
+    "spiele vier in einer Reihe",
+    "4",
+    "Spalte 6",
+    "wo hast du eingeworfen",
+    "gib mir einen Tipp",
+    "zurück",
+    "spiele vier in einer Reihe, du fängst an",
+    "zeig die Regeln"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

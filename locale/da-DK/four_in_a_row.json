@@ -1,0 +1,150 @@
+{
+ "lang": "da",
+ "title": "Fire på stribe",
+ "names": [
+  "fire på stribe",
+  "fire på række",
+  "4 på stribe"
+ ],
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "nemt",
+   "for børn"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "hård"
+  ]
+ },
+ "emkay_first": [
+  "du starter",
+  "du begynder",
+  "emkay starter",
+  "du må starte"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg sige"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "status",
+  "hvilke kolonner er fulde"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvor lagde du",
+  "hvad var dit træk",
+  "dit træk"
+ ],
+ "hint": [
+  "et tip",
+  "giv mig et tip",
+  "hjælp mig",
+  "hvor skal jeg lægge",
+  "foreslå et træk"
+ ],
+ "undo": [
+  "fortryd",
+  "tag det tilbage",
+  "tag trækket tilbage",
+  "gå tilbage"
+ ],
+ "quit": [
+  "stop med at spille",
+  "stop spillet",
+  "jeg vil stoppe",
+  "sæt spillet på pause",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "fra begyndelsen",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du lægger rød og begynder; Emkay lægger gul. Kolonnerne har numrene 1 til 7 fra venstre - sig bare kolonnen: 4.",
+  "En brik falder ned i det nederste ledige hul i sin kolonne. Så er det den andens tur.",
+  "Fire af dine brikker på stribe - vandret, lodret eller på skrå - vinder.",
+  "Er rammen fuld, uden at nogen har fire, er det uafgjort.",
+  "Med en rigtig ramme: læg Emkays brikker, hvor den siger. Sig fortryd for at tage et træk tilbage, eller bed om et tip."
+ ],
+ "say": {
+  "intro": "Velkommen til Fire på stribe!",
+  "welcome_back": "Velkommen tilbage til Fire på stribe.",
+  "bye": "Spillet er gemt. Sig spil fire på stribe for at fortsætte.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_rules": "Du lægger rød, jeg lægger gul. Kolonnerne har numrene 1 til 7 fra venstre, så sig bare kolonnen. Fire på stribe vinder - vandret, lodret eller på skrå. Spiller du med en rigtig ramme? Så læg mine brikker, hvor jeg siger.",
+  "i_start": "Jeg begynder.",
+  "your_turn": "Din tur.",
+  "you_drop": "Du lægger i {col}.",
+  "i_drop": "Jeg lægger i {col}.",
+  "i_dropped": "Jeg lagde i {col}.",
+  "you_win": "Fire på stribe - du vinder! Godt spillet! Sig nyt spil for et til.",
+  "i_win": "Fire på stribe - jeg vinder. Godt spil! Sig nyt spil for et til.",
+  "draw": "Rammen er fuld - det er uafgjort.",
+  "status": "Du har {you} brikker i, jeg har {me}.",
+  "full_columns": "Fulde: {cols}.",
+  "say_column": "Sig en kolonne fra 1 til 7.",
+  "full": "Kolonne {col} er fuld.",
+  "hint_col": "Prøv kolonne {col}.",
+  "undone": "Jeg tog dit sidste træk og mit tilbage.",
+  "nothing_to_undo": "Der er ikke noget at tage tilbage.",
+  "help": "Sig den kolonne, du lægger i, fra 1 til 7 - bare 4, eller kolonne 4. Sig fortryd for at tage et træk tilbage, bed om et tip, spørg hvor jeg lagde, eller hvilke kolonner der er fulde."
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vandt!",
+  "lost": "Emkay vandt",
+  "draw": "Uafgjort"
+ },
+ "store": {
+  "name": "Fire på stribe",
+  "description": "Fire på stribe mod Emkay med stemmen. Kolonnerne har numrene 1 til 7, så et træk er bare \"4\". Let, normal eller svær, du starter eller Emkay gør. Spil på skærmen eller med din egen ramme - læg Emkays brikker, hvor den siger. Sig \"spil fire på stribe\".",
+  "examples": [
+   "spil fire på stribe",
+   "4",
+   "kolonne 6",
+   "hvor lagde du",
+   "giv mig et tip",
+   "fortryd",
+   "spil fire på stribe, du starter",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Fire på stribe",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "discs": "Brikker (dig – Emkay)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Fire på stribe",
+  "description": "Fire på stribe mod Emkay med stemmen. Kolonnerne har numrene 1 til 7, så et træk er bare \"4\". Let, normal eller svær, du starter eller Emkay gør. Spil på skærmen eller med din egen ramme - læg Emkays brikker, hvor den siger. Sig \"spil fire på stribe\".",
+  "examples": [
+    "spil fire på stribe",
+    "4",
+    "kolonne 6",
+    "hvor lagde du",
+    "giv mig et tip",
+    "fortryd",
+    "spil fire på stribe, du starter",
+    "vis reglerne"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

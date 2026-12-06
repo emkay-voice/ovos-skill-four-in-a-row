@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-four-in-a-row.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-four-in-a-row",
+  "package_name": "ovos-skill-four-in-a-row",
+  "pip_spec": "ovos-skill-four-in-a-row",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Four in a Row",
+  "description": "Four in a row against Emkay, by voice. The columns are numbered 1 to 7, so a move is just \"4\". Easy, normal or hard, you start or Emkay does. Play on the screen or with your own frame - drop Emkay's discs where it says. Say \"play four in a row\".",
+  "examples": [
+    "play four in a row",
+    "4",
+    "column 6",
+    "where did you go",
+    "give me a hint",
+    "undo",
+    "play four in a row, you start",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png"
+}

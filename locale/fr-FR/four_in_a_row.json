@@ -1,0 +1,144 @@
+{
+ "lang": "fr",
+ "title": "Quatre en ligne",
+ "names": [
+  "quatre en ligne",
+  "quatre à la suite"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "pour les enfants"
+  ],
+  "hard": [
+   "difficile",
+   "dur"
+  ]
+ },
+ "emkay_first": [
+  "tu commences",
+  "commence toi",
+  "emkay commence"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dis"
+ ],
+ "status_q": [
+  "combien de pions",
+  "le score",
+  "statut",
+  "quelles colonnes sont pleines"
+ ],
+ "repeat": [
+  "répète",
+  "redis-le",
+  "où as-tu joué",
+  "quel était ton coup",
+  "ton coup"
+ ],
+ "hint": [
+  "un indice",
+  "donne-moi un indice",
+  "aide-moi",
+  "où dois-je jouer",
+  "propose un coup"
+ ],
+ "undo": [
+  "annule",
+  "reprends",
+  "retour"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Tu joues les rouges et tu commences ; Emkay joue les jaunes. Les colonnes sont numérotées de 1 à 7 depuis la gauche - dis simplement la colonne : 4.",
+  "Un pion tombe dans le trou libre le plus bas de sa colonne. Puis c'est à l'autre.",
+  "Quatre de tes pions alignés - à l'horizontale, à la verticale ou en diagonale - gagnent.",
+  "Quand la grille est pleine sans que personne n'en ait quatre, c'est match nul.",
+  "Avec une vraie grille : place les pions d'Emkay là où il le dit. Dis annule pour reprendre un coup, ou demande un indice."
+ ],
+ "say": {
+  "intro": "Bienvenue à Quatre en ligne !",
+  "welcome_back": "Bon retour à Quatre en ligne.",
+  "bye": "La partie est sauvegardée. Dis joue à quatre en ligne pour continuer.",
+  "list": "{items} et {last}",
+  "none": "aucune",
+  "intro_rules": "Tu joues les rouges, moi les jaunes. Les colonnes sont numérotées de 1 à 7 depuis la gauche, alors dis simplement la colonne. Quatre alignés gagnent - à l'horizontale, à la verticale ou en diagonale. Tu joues avec une vraie grille ? Alors place mes pions là où je le dis.",
+  "i_start": "Je commence.",
+  "your_turn": "À toi.",
+  "you_drop": "Tu joues en {col}.",
+  "i_drop": "Je joue en {col}.",
+  "i_dropped": "J'ai joué en {col}.",
+  "you_win": "Quatre en ligne - tu gagnes ! Bien joué ! Dis nouvelle partie pour en refaire une.",
+  "i_win": "Quatre en ligne - je gagne. Belle partie ! Dis nouvelle partie pour en refaire une.",
+  "draw": "La grille est pleine - match nul.",
+  "status": "Tu as {you} pions dedans, j'en ai {me}.",
+  "full_columns": "Pleines : {cols}.",
+  "say_column": "Dis une colonne de 1 à 7.",
+  "full": "La colonne {col} est pleine.",
+  "hint_col": "Essaie la colonne {col}.",
+  "undone": "J'ai repris ton dernier coup et le mien.",
+  "nothing_to_undo": "Il n'y a rien à reprendre.",
+  "help": "Dis la colonne où tu joues, de 1 à 7 - juste 4, ou colonne 4. Dis annule pour reprendre un coup, demande un indice, où j'ai joué, ou quelles colonnes sont pleines."
+ },
+ "panel": {
+  "you": "Toi",
+  "emkay": "Emkay",
+  "your_turn": "À toi",
+  "won": "Tu as gagné !",
+  "lost": "Emkay a gagné",
+  "draw": "Match nul"
+ },
+ "store": {
+  "name": "Quatre en ligne",
+  "description": "Quatre en ligne contre Emkay, à la voix. Les colonnes sont numérotées de 1 à 7, alors un coup, c'est juste \"4\". Facile, normal ou difficile, tu commences ou Emkay. Joue à l'écran ou avec ta propre grille - place les pions d'Emkay là où il le dit. Dis \"joue à quatre en ligne\".",
+  "examples": [
+   "joue à quatre en ligne",
+   "4",
+   "colonne 6",
+   "où as-tu joué",
+   "donne-moi un indice",
+   "annule",
+   "joue à quatre en ligne, tu commences",
+   "montre les règles"
+  ]
+ },
+ "cp": {
+  "title": "Quatre en ligne",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "discs": "Pions (toi – Emkay)"
+ }
+}

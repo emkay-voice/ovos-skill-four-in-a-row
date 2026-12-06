@@ -1,0 +1,143 @@
+{
+ "lang": "eu",
+ "title": "Lau lerroan",
+ "names": [
+  "lau lerroan",
+  "lau ilaran"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "emkay_first": [
+  "zu hasi",
+  "hasi zu",
+  "emkay hasten da"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer esan behar dut"
+ ],
+ "status_q": [
+  "zenbat fitxa",
+  "markagailua",
+  "egoera",
+  "zein zutabe daude beteta"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "non bota duzu",
+  "zein izan da zure mugimendua",
+  "zure mugimendua"
+ ],
+ "hint": [
+  "aholku bat",
+  "eman aholku bat",
+  "lagundu",
+  "non bota",
+  "proposatu mugimendu bat"
+ ],
+ "undo": [
+  "desegin",
+  "atzera"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Zuk gorriak botatzen dituzu eta zu hasten zara; Emkayk horiak. Zutabeak 1etik 7ra zenbakituta daude ezkerretik - esan zutabea besterik ez: 4.",
+  "Fitxa bat bere zutabeko zulo libre baxuenera erortzen da. Gero bestearen txanda da.",
+  "Zure lau fitxa lerroan - horizontalean, bertikalean edo diagonalean - irabazten dute.",
+  "Taula beteta badago eta inork ez badu lau, berdinketa da.",
+  "Benetako taula batean: bota Emkayren fitxak berak esan bezala. Esan desegin mugimendu bat atzera egiteko, edo eskatu aholku bat."
+ ],
+ "say": {
+  "intro": "Ongi etorri Lau lerroanera!",
+  "welcome_back": "Ongi etorri berriro Lau lerroanera.",
+  "bye": "Jokoa gordeta dago. Esan jokatu lau lerroan jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "bat ere ez",
+  "intro_rules": "Zuk gorriak botatzen dituzu, nik horiak. Zutabeak 1etik 7ra zenbakituta daude ezkerretik, beraz esan zutabea besterik ez. Lau lerroan irabazten du - horizontalean, bertikalean edo diagonalean. Benetako taula batean ari zara? Orduan bota nire fitxak nik esan bezala.",
+  "i_start": "Ni hasten naiz.",
+  "your_turn": "Zure txanda.",
+  "you_drop": "{col}. zutabean botatzen duzu.",
+  "i_drop": "{col}. zutabean botatzen dut.",
+  "i_dropped": "{col}. zutabean bota dut.",
+  "you_win": "Lau lerroan - zuk irabazten duzu! Ondo jokatua! Esan joko berria beste baterako.",
+  "i_win": "Lau lerroan - nik irabazten dut. Joko ona! Esan joko berria beste baterako.",
+  "draw": "Taula beteta dago - berdinketa.",
+  "status": "Zuk {you} fitxa dituzu barruan, nik {me}.",
+  "full_columns": "Beteta: {cols}.",
+  "say_column": "Esan zutabe bat 1etik 7ra.",
+  "full": "{col}. zutabea beteta dago.",
+  "hint_col": "Saiatu {col}. zutabean.",
+  "undone": "Zure azken mugimendua eta nirea desegin ditut.",
+  "nothing_to_undo": "Ez dago ezer desegiteko.",
+  "help": "Esan zein zutabetan botatzen duzun, 1etik 7ra - 4 besterik ez, edo 4. zutabea. Esan desegin mugimendu bat atzera egiteko, eskatu aholku bat, galdetu non bota dudan, edo zein zutabe dauden beteta."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "your_turn": "Zure txanda",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du",
+  "draw": "Berdinketa"
+ },
+ "store": {
+  "name": "Lau lerroan",
+  "description": "Lau lerroan Emkayren aurka ahotsez. Zutabeak 1etik 7ra zenbakituta daude, beraz mugimendu bat \"4\" besterik ez da. Erraza, normala edo zaila, zu hasten zara edo Emkay. Jokatu pantailan edo zure taulan - bota Emkayren fitxak berak esan bezala. Esan \"jokatu lau lerroan\".",
+  "examples": [
+   "jokatu lau lerroan",
+   "4",
+   "6. zutabea",
+   "non bota duzu",
+   "eman aholku bat",
+   "desegin",
+   "jokatu lau lerroan, zu hasi",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Lau lerroan",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "discs": "Fitxak (zu – Emkay)"
+ }
+}

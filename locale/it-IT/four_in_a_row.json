@@ -1,0 +1,142 @@
+{
+ "lang": "it",
+ "title": "Quattro in fila",
+ "names": [
+  "quattro in fila",
+  "quattro in riga"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "emkay_first": [
+  "comincia tu",
+  "inizia tu",
+  "emkay comincia"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo dire"
+ ],
+ "status_q": [
+  "quante pedine",
+  "punteggio",
+  "stato",
+  "quali colonne sono piene"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "dove hai messo",
+  "qual era la tua mossa",
+  "la tua mossa"
+ ],
+ "hint": [
+  "un suggerimento",
+  "dammi un suggerimento",
+  "aiutami",
+  "dove metto",
+  "suggerisci una mossa"
+ ],
+ "undo": [
+  "annulla",
+  "indietro"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Tu metti il rosso e cominci; Emkay mette il giallo. Le colonne sono numerate da 1 a 7 da sinistra - di' solo la colonna: 4.",
+  "Una pedina cade nel buco libero più basso della sua colonna. Poi tocca all'altro.",
+  "Quattro tue pedine in fila - in orizzontale, in verticale o in diagonale - vincono.",
+  "Se la griglia è piena e nessuno ne ha quattro, è patta.",
+  "Con una griglia vera: metti le pedine di Emkay dove dice. Di' annulla per riprendere una mossa, o chiedi un suggerimento."
+ ],
+ "say": {
+  "intro": "Benvenuto a Quattro in fila!",
+  "welcome_back": "Bentornato a Quattro in fila.",
+  "bye": "La partita è salvata. Di' gioca a quattro in fila per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuna",
+  "intro_rules": "Tu metti il rosso, io il giallo. Le colonne sono numerate da 1 a 7 da sinistra, quindi di' solo la colonna. Quattro in fila vince - in orizzontale, in verticale o in diagonale. Giochi con una griglia vera? Allora metti le mie pedine dove dico io.",
+  "i_start": "Comincio io.",
+  "your_turn": "Tocca a te.",
+  "you_drop": "Metti nella {col}.",
+  "i_drop": "Metto nella {col}.",
+  "i_dropped": "Ho messo nella {col}.",
+  "you_win": "Quattro in fila - vinci tu! Ben giocato! Di' nuova partita per un'altra.",
+  "i_win": "Quattro in fila - vinco io. Bella partita! Di' nuova partita per un'altra.",
+  "draw": "La griglia è piena - è patta.",
+  "status": "Tu hai {you} pedine dentro, io ne ho {me}.",
+  "full_columns": "Piene: {cols}.",
+  "say_column": "Di' una colonna da 1 a 7.",
+  "full": "La colonna {col} è piena.",
+  "hint_col": "Prova la colonna {col}.",
+  "undone": "Ho ripreso la tua ultima mossa e la mia.",
+  "nothing_to_undo": "Non c'è niente da riprendere.",
+  "help": "Di' la colonna dove metti, da 1 a 7 - solo 4, o colonna 4. Di' annulla per riprendere una mossa, chiedi un suggerimento, dove ho messo, o quali colonne sono piene."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Tocca a te",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto",
+  "draw": "Patta"
+ },
+ "store": {
+  "name": "Quattro in fila",
+  "description": "Quattro in fila contro Emkay con la voce. Le colonne sono numerate da 1 a 7, quindi una mossa è solo \"4\". Facile, normale o difficile, cominci tu o Emkay. Gioca sullo schermo o con la tua griglia - metti le pedine di Emkay dove dice. Di' \"gioca a quattro in fila\".",
+  "examples": [
+   "gioca a quattro in fila",
+   "4",
+   "colonna 6",
+   "dove hai messo",
+   "dammi un suggerimento",
+   "annulla",
+   "gioca a quattro in fila, comincia tu",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Quattro in fila",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "discs": "Pedine (tu – Emkay)"
+ }
+}

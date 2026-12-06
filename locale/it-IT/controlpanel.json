@@ -1,0 +1,21 @@
+{
+ "fourinarow.title": "Quattro in fila",
+ "fourinarow.game": "La partita",
+ "fourinarow.none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+ "fourinarow.playing": "La partita è in corso.",
+ "fourinarow.play": "Gioca sul dispositivo",
+ "fourinarow.started": "Parte sul dispositivo.",
+ "fourinarow.reset": "Ricomincia",
+ "fourinarow.was_reset": "La partita salvata è stata eliminata.",
+ "fourinarow.confirm_reset": "Eliminare la partita salvata?",
+ "fourinarow.stop": "Ferma la partita",
+ "fourinarow.settings": "Impostazioni",
+ "fourinarow.pictures": "Mostra immagini",
+ "fourinarow.layout": "Orientamento dello schermo",
+ "fourinarow.layout_auto": "Come sta lo schermo",
+ "fourinarow.layout_portrait": "Verticale",
+ "fourinarow.layout_landscape": "Orizzontale",
+ "fourinarow.discs": "Pedine (tu – Emkay)",
+ "fourinarow.intro": "Quattro in fila contro Emkay con la voce. Le colonne sono numerate da 1 a 7, quindi una mossa è solo \"4\". Facile, normale o difficile, cominci tu o Emkay. Gioca sullo schermo o con la tua griglia - metti le pedine di Emkay dove dice. Di' \"gioca a quattro in fila\".",
+ "fourinarow.rules": "Regole • Tu metti il rosso e cominci; Emkay mette il giallo. Le colonne sono numerate da 1 a 7 da sinistra - di' solo la colonna: 4. • Una pedina cade nel buco libero più basso della sua colonna. Poi tocca all'altro. • Quattro tue pedine in fila - in orizzontale, in verticale o in diagonale - vincono. • Se la griglia è piena e nessuno ne ha quattro, è patta. • Con una griglia vera: metti le pedine di Emkay dove dice. Di' annulla per riprendere una mossa, o chiedi un suggerimento."
+}
