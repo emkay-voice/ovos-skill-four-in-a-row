@@ -17,5 +17,7 @@
  "fourinarow.layout_landscape": "Paisagem",
  "fourinarow.discs": "Fichas (você – Emkay)",
  "fourinarow.intro": "Quatro em linha contra a Emkay com a voz. As colunas são numeradas de 1 a 7, então uma jogada é só \"4\". Fácil, normal ou difícil, você começa ou a Emkay. Jogue na tela ou no seu próprio tabuleiro - coloque as fichas da Emkay onde ela disser. Diga \"jogar quatro em linha\".",
- "fourinarow.rules": "Regras • Você joga com o vermelho e começa; a Emkay joga com o amarelo. As colunas são numeradas de 1 a 7 a partir da esquerda - diga só a coluna: 4. • Uma ficha cai no buraco livre mais baixo da sua coluna. Depois é a vez do outro. • Quatro fichas suas em linha - na horizontal, na vertical ou na diagonal - ganham. • Se o tabuleiro encher sem ninguém ter quatro, é empate. • Num tabuleiro de verdade: coloque as fichas da Emkay onde ela disser. Diga desfazer para voltar uma jogada, ou peça uma dica."
+ "fourinarow.rules": "Regras • Você joga com o vermelho e começa; a Emkay joga com o amarelo. As colunas são numeradas de 1 a 7 a partir da esquerda - diga só a coluna: 4. • Uma ficha cai no buraco livre mais baixo da sua coluna. Depois é a vez do outro. • Quatro fichas suas em linha - na horizontal, na vertical ou na diagonal - ganham. • Se o tabuleiro encher sem ninguém ter quatro, é empate. • Num tabuleiro de verdade: coloque as fichas da Emkay onde ela disser. Diga desfazer para voltar uma jogada, ou peça uma dica.",
+ "fourinarow.answer_seconds": "Tempo para pensar (segundos)",
+ "fourinarow.answer_seconds.hint": "Quanto tempo espera em silêncio por uma resposta – ouvindo sem palavra de ativação – antes de um lembrete gentil."
 }

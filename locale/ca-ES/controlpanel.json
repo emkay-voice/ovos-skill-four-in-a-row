@@ -17,5 +17,7 @@
  "fourinarow.layout_landscape": "Horitzontal",
  "fourinarow.discs": "Fitxes (tu – Emkay)",
  "fourinarow.intro": "Quatre en ratlla contra l'Emkay amb la veu. Les columnes estan numerades de l'1 al 7, així que una jugada és només \"4\". Fàcil, normal o difícil, comences tu o l'Emkay. Juga a la pantalla o amb el teu tauler - tira les fitxes de l'Emkay on digui. Digues \"juga a quatre en ratlla\".",
- "fourinarow.rules": "Regles • Tu tires vermelles i comences; l'Emkay tira grogues. Les columnes estan numerades de l'1 al 7 des de l'esquerra - digues només la columna: 4. • Una fitxa cau al forat lliure més baix de la seva columna. Després li toca a l'altre. • Quatre fitxes teves en ratlla - en horitzontal, en vertical o en diagonal - guanyen. • Si el tauler s'omple sense que ningú en tingui quatre, és empat. • Amb un tauler de veritat: tira les fitxes de l'Emkay on digui. Digues desfés per retirar una jugada, o demana una pista."
+ "fourinarow.rules": "Regles • Tu tires vermelles i comences; l'Emkay tira grogues. Les columnes estan numerades de l'1 al 7 des de l'esquerra - digues només la columna: 4. • Una fitxa cau al forat lliure més baix de la seva columna. Després li toca a l'altre. • Quatre fitxes teves en ratlla - en horitzontal, en vertical o en diagonal - guanyen. • Si el tauler s'omple sense que ningú en tingui quatre, és empat. • Amb un tauler de veritat: tira les fitxes de l'Emkay on digui. Digues desfés per retirar una jugada, o demana una pista.",
+ "fourinarow.answer_seconds": "Temps per pensar (segons)",
+ "fourinarow.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable."
 }

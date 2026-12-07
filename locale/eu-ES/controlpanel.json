@@ -17,5 +17,7 @@
  "fourinarow.layout_landscape": "Horizontala",
  "fourinarow.discs": "Fitxak (zu – Emkay)",
  "fourinarow.intro": "Lau lerroan Emkayren aurka ahotsez. Zutabeak 1etik 7ra zenbakituta daude, beraz mugimendu bat \"4\" besterik ez da. Erraza, normala edo zaila, zu hasten zara edo Emkay. Jokatu pantailan edo zure taulan - bota Emkayren fitxak berak esan bezala. Esan \"jokatu lau lerroan\".",
- "fourinarow.rules": "Arauak • Zuk gorriak botatzen dituzu eta zu hasten zara; Emkayk horiak. Zutabeak 1etik 7ra zenbakituta daude ezkerretik - esan zutabea besterik ez: 4. • Fitxa bat bere zutabeko zulo libre baxuenera erortzen da. Gero bestearen txanda da. • Zure lau fitxa lerroan - horizontalean, bertikalean edo diagonalean - irabazten dute. • Taula beteta badago eta inork ez badu lau, berdinketa da. • Benetako taula batean: bota Emkayren fitxak berak esan bezala. Esan desegin mugimendu bat atzera egiteko, edo eskatu aholku bat."
+ "fourinarow.rules": "Arauak • Zuk gorriak botatzen dituzu eta zu hasten zara; Emkayk horiak. Zutabeak 1etik 7ra zenbakituta daude ezkerretik - esan zutabea besterik ez: 4. • Fitxa bat bere zutabeko zulo libre baxuenera erortzen da. Gero bestearen txanda da. • Zure lau fitxa lerroan - horizontalean, bertikalean edo diagonalean - irabazten dute. • Taula beteta badago eta inork ez badu lau, berdinketa da. • Benetako taula batean: bota Emkayren fitxak berak esan bezala. Esan desegin mugimendu bat atzera egiteko, edo eskatu aholku bat.",
+ "fourinarow.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "fourinarow.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik."
 }

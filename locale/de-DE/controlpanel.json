@@ -17,5 +17,7 @@
  "fourinarow.layout_landscape": "Querformat",
  "fourinarow.discs": "Steine (du – Emkay)",
  "fourinarow.intro": "Vier in einer Reihe gegen Emkay per Stimme. Die Spalten sind von 1 bis 7 nummeriert, also ist ein Zug einfach \"4\". Leicht, normal oder schwer, du fängst an oder Emkay. Spiel auf dem Bildschirm oder mit deinem eigenen Gestell - wirf Emkays Steine ein, wo es sagt. Sag \"spiele vier in einer Reihe\".",
- "fourinarow.rules": "Regeln • Du wirfst Rot und fängst an; Emkay wirft Gelb. Die Spalten sind von links von 1 bis 7 nummeriert - sag einfach die Spalte: 4. • Ein Stein fällt in das unterste freie Loch seiner Spalte. Dann ist der andere dran. • Vier deiner Steine in einer Reihe - waagerecht, senkrecht oder schräg - gewinnen. • Ist das Gestell voll und niemand hat vier, ist es unentschieden. • Mit einem echten Gestell: wirf Emkays Steine ein, wo es sagt. Sag zurück, um einen Zug zurückzunehmen, oder frag nach einem Tipp."
+ "fourinarow.rules": "Regeln • Du wirfst Rot und fängst an; Emkay wirft Gelb. Die Spalten sind von links von 1 bis 7 nummeriert - sag einfach die Spalte: 4. • Ein Stein fällt in das unterste freie Loch seiner Spalte. Dann ist der andere dran. • Vier deiner Steine in einer Reihe - waagerecht, senkrecht oder schräg - gewinnen. • Ist das Gestell voll und niemand hat vier, ist es unentschieden. • Mit einem echten Gestell: wirf Emkays Steine ein, wo es sagt. Sag zurück, um einen Zug zurückzunehmen, oder frag nach einem Tipp.",
+ "fourinarow.answer_seconds": "Bedenkzeit (Sekunden)",
+ "fourinarow.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung."
 }

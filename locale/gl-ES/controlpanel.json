@@ -17,5 +17,7 @@
  "fourinarow.layout_landscape": "Horizontal",
  "fourinarow.discs": "Fichas (ti – Emkay)",
  "fourinarow.intro": "Catro en raia contra Emkay coa voz. As columnas están numeradas do 1 ao 7, así que unha xogada é só \"4\". Fácil, normal ou difícil, comezas ti ou Emkay. Xoga na pantalla ou co teu taboleiro - bota as fichas de Emkay onde diga. Di \"xoga a catro en raia\".",
- "fourinarow.rules": "Regras • Ti botas vermellas e comezas; Emkay bota amarelas. As columnas están numeradas do 1 ao 7 desde a esquerda - di só a columna: 4. • Unha ficha cae no burato libre máis baixo da súa columna. Despois tócalle ao outro. • Catro fichas túas en raia - en horizontal, en vertical ou en diagonal - gañan. • Se o taboleiro se enche sen que ninguén teña catro, é empate. • Cun taboleiro de verdade: bota as fichas de Emkay onde diga. Di desfacer para retirar unha xogada, ou pide unha pista."
+ "fourinarow.rules": "Regras • Ti botas vermellas e comezas; Emkay bota amarelas. As columnas están numeradas do 1 ao 7 desde a esquerda - di só a columna: 4. • Unha ficha cae no burato libre máis baixo da súa columna. Despois tócalle ao outro. • Catro fichas túas en raia - en horizontal, en vertical ou en diagonal - gañan. • Se o taboleiro se enche sen que ninguén teña catro, é empate. • Cun taboleiro de verdade: bota as fichas de Emkay onde diga. Di desfacer para retirar unha xogada, ou pide unha pista.",
+ "fourinarow.answer_seconds": "Tempo para pensar (segundos)",
+ "fourinarow.answer_seconds.hint": "Canto tempo agarda en silencio unha resposta – escoitando sen palabra de activación – antes dun recordatorio amable."
 }
