@@ -17,5 +17,7 @@
  "fourinarow.layout_landscape": "Liggend",
  "fourinarow.discs": "Schijven (jij – Emkay)",
  "fourinarow.intro": "Vier op een rij tegen Emkay met je stem. De kolommen zijn genummerd van 1 tot 7, dus een zet is gewoon \"4\". Makkelijk, normaal of moeilijk, jij begint of Emkay. Speel op het scherm of met je eigen rek - gooi de schijven van Emkay waar hij zegt. Zeg \"speel vier op een rij\".",
- "fourinarow.rules": "Regels • Jij gooit rood en begint; Emkay gooit geel. De kolommen zijn genummerd van 1 tot 7 vanaf links - zeg gewoon de kolom: 4. • Een schijf valt in het laagste vrije gat van zijn kolom. Dan is de ander aan de beurt. • Vier van jouw schijven op een rij - horizontaal, verticaal of schuin - winnen. • Is het rek vol en heeft niemand vier, dan is het gelijkspel. • Met een echt rek: gooi de schijven van Emkay waar hij zegt. Zeg terug om een zet terug te nemen, of vraag om een tip."
+ "fourinarow.rules": "Regels • Jij gooit rood en begint; Emkay gooit geel. De kolommen zijn genummerd van 1 tot 7 vanaf links - zeg gewoon de kolom: 4. • Een schijf valt in het laagste vrije gat van zijn kolom. Dan is de ander aan de beurt. • Vier van jouw schijven op een rij - horizontaal, verticaal of schuin - winnen. • Is het rek vol en heeft niemand vier, dan is het gelijkspel. • Met een echt rek: gooi de schijven van Emkay waar hij zegt. Zeg terug om een zet terug te nemen, of vraag om een tip.",
+ "fourinarow.answer_seconds": "Bedenktijd (seconden)",
+ "fourinarow.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering."
 }

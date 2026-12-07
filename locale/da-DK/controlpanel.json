@@ -17,5 +17,7 @@
  "fourinarow.layout_landscape": "Liggende",
  "fourinarow.discs": "Brikker (dig – Emkay)",
  "fourinarow.intro": "Fire på stribe mod Emkay med stemmen. Kolonnerne har numrene 1 til 7, så et træk er bare \"4\". Let, normal eller svær, du starter eller Emkay gør. Spil på skærmen eller med din egen ramme - læg Emkays brikker, hvor den siger. Sig \"spil fire på stribe\".",
- "fourinarow.rules": "Regler • Du lægger rød og begynder; Emkay lægger gul. Kolonnerne har numrene 1 til 7 fra venstre - sig bare kolonnen: 4. • En brik falder ned i det nederste ledige hul i sin kolonne. Så er det den andens tur. • Fire af dine brikker på stribe - vandret, lodret eller på skrå - vinder. • Er rammen fuld, uden at nogen har fire, er det uafgjort. • Med en rigtig ramme: læg Emkays brikker, hvor den siger. Sig fortryd for at tage et træk tilbage, eller bed om et tip."
+ "fourinarow.rules": "Regler • Du lægger rød og begynder; Emkay lægger gul. Kolonnerne har numrene 1 til 7 fra venstre - sig bare kolonnen: 4. • En brik falder ned i det nederste ledige hul i sin kolonne. Så er det den andens tur. • Fire af dine brikker på stribe - vandret, lodret eller på skrå - vinder. • Er rammen fuld, uden at nogen har fire, er det uafgjort. • Med en rigtig ramme: læg Emkays brikker, hvor den siger. Sig fortryd for at tage et træk tilbage, eller bed om et tip.",
+ "fourinarow.answer_seconds": "Betænkningstid (sekunder)",
+ "fourinarow.answer_seconds.hint": "Hvor længe der ventes stille på et svar – og lyttes uden vækkeord – før en venlig påmindelse."
 }
