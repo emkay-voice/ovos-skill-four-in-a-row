@@ -1,11 +1,11 @@
-# <img src='icon.png' card_color='#1E40AF' width='50' height='50' style='vertical-align:bottom'/> Four in a Row
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/icon.png' card_color='#1E40AF' width='50' height='50' style='vertical-align:bottom'/> Four in a Row
 
 **Four in a row against Emkay, by voice.** The seven columns are numbered 1 to 7 from the left, so a
 move is just *"4"*. You drop red, Emkay drops yellow and says its column – play on the screen, or
 with your own frame and drop Emkay's discs where it says. Easy, normal or hard; you start, or Emkay
 does. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Four in a row on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Four in a row on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/screenshot.png' alt='Four in a row on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-four-in-a-row/main/screenshot-portrait.png' alt='Four in a row on a standing screen' height='300'/>
 
 ## Examples
 
